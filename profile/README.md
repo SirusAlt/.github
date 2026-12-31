@@ -1,3 +1,5 @@
-| AtlasLoot\n
-| BigBrother\n
-| VuhDo\n
+<div align="center">
+| AtlasLoot
+| BigBrother
+| VuhDo
+</div>
