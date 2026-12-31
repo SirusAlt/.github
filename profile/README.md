@@ -1,6 +1,6 @@
 <div align="left">
   
-| AtlasLoot
+| AtlasLoot - https://github.com/SirusAlt/AtlasLoot
 
 | BigBrother - https://github.com/SirusAlt/BigBrother
 
