@@ -1,3 +1,3 @@
-| AtlasLoot 
-| BigBrother 
-| VuhDo 
+| AtlasLoot\n
+| BigBrother\n
+| VuhDo\n
