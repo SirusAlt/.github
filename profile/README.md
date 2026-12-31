@@ -1,5 +1,3 @@
 | AtlasLoot 
 | BigBrother 
 | VuhDo 
-
-.github
