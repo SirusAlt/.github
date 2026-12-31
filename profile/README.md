@@ -4,6 +4,6 @@
 
 | BigBrother
 
-| VuhDo
+| VuhDo - https://github.com/SirusAlt/VuhDo
 
 </div>
